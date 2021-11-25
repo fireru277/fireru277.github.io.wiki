@@ -2,4 +2,4 @@
 
 ## АД(Мастер):
 
-![image](https://sun9-65.userapi.com/impg/BQ2D5mz9B_1iU3-AwgfZmWEwa-vS9niUXUZ9BQ/8A0Nn_AIidE.jpg?size=1023x707&quality=96&sign=4e6dfe73953fadcd47f3191e97a6a43a&type=album)
+![image](https://sun9-37.userapi.com/impg/85V96ZexKccQ776q8jR00F97jPggabcWBsUK7A/nR_NR1AfrsY.jpg?size=1023x707&quality=96&sign=8fb82f52e81491f326b76efd2893c272&type=album)
