@@ -1,3 +1,9 @@
+# IDEF0-диаграмма процесса внедрения:
+
+![image](https://sun9-76.userapi.com/impg/B7fxIPKpfw2oJpFpUbB4YRoBnxAjDPqiSXJh3A/QDZCeFYUxYA.jpg?size=1023x707&quality=96&sign=6865c9db42383a1c281152a5ccdb915f&type=album)
+
+![image](https://sun9-35.userapi.com/impg/zGagd7VqMxo0K6li8AaWHifQ0Hu6BuQiFAT5aQ/CF3UJWs85Xg.jpg?size=1023x707&quality=96&sign=64aa2d926b05acc115128d269be089f6&type=album)
+
 # IDEF0-диаграммы по каждой роли в проекте:
 
 ## АД(Мастер), РП(Владелец продукта):
