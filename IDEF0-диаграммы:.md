@@ -1,8 +1,14 @@
 # IDEF0-диаграмма процесса внедрения:
 
+Контекстная диаграмма (А-0)
 ![image](https://sun9-76.userapi.com/impg/B7fxIPKpfw2oJpFpUbB4YRoBnxAjDPqiSXJh3A/QDZCeFYUxYA.jpg?size=1023x707&quality=96&sign=6865c9db42383a1c281152a5ccdb915f&type=album)
 
+Диаграмма верхнего уровня (А0)
 ![image](https://sun9-35.userapi.com/impg/zGagd7VqMxo0K6li8AaWHifQ0Hu6BuQiFAT5aQ/CF3UJWs85Xg.jpg?size=1023x707&quality=96&sign=64aa2d926b05acc115128d269be089f6&type=album)
+
+### Декомпозиция процесса внутренней среды (А2):
+![image](https://sun9-60.userapi.com/impg/llQ7oKFn9Hvvj0RrLHxEq2Lt2ygLdmwSjgNOkg/lAZ-l9w2bpo.jpg?size=1023x707&quality=96&sign=e9ba1b3c050dd46d4c92161a9d099252&type=album)
+
 
 # IDEF0-диаграммы по каждой роли в проекте:
 
