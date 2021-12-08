@@ -3,3 +3,5 @@
 [Лабораторные 4-6](https://github.com/fireru277/fireru277.github.io/wiki/Отчет-по-лабораторным-работам-4-6)
 
 [IDEF0-диаграммы ролей](https://github.com/fireru277/fireru277.github.io/wiki/IDEF0-диаграммы:)
+
+[Руководство пользователя](https://github.com/fireru277/fireru277.github.io/wiki/Руководство-пользователя)
