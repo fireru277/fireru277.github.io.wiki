@@ -6,4 +6,4 @@
 
 [Руководство пользователя](https://github.com/fireru277/fireru277.github.io/wiki/Руководство-пользователя)
 
-[Расчет ](https://github.com/fireru277/fireru277.github.io/wiki/Расчёт-сравнительной-статистики)
+[Сравнительная статистика](https://github.com/fireru277/fireru277.github.io/wiki/Расчёт-сравнительной-статистики)
