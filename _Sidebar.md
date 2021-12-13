@@ -1,6 +1,6 @@
 [Лабораторные 1-3](https://github.com/fireru277/fireru277.github.io.git)
 
-[Лабораторные 4-6](https://github.com/fireru277/fireru277.github.io/wiki/Отчет-по-лабораторным-работам-4-6)
+[Отчет о внедрении](https://github.com/fireru277/fireru277.github.io/wiki/Отчет-по-лабораторным-работам-4-6)
 
 [IDEF0-диаграммы ролей](https://github.com/fireru277/fireru277.github.io/wiki/IDEF0-диаграммы:)
 
