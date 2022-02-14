@@ -7,3 +7,5 @@
 [Руководство пользователя](https://github.com/fireru277/fireru277.github.io/wiki/Руководство-пользователя)
 
 [Сравнительная статистика](https://github.com/fireru277/fireru277.github.io/wiki/Расчёт-сравнительной-статистики)
+
+[Курсовой проект](https://github.com/fireru277/fireru277.github.io/wiki/Курсовой-проект)
