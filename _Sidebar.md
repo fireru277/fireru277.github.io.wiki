@@ -9,3 +9,5 @@
 [Сравнительная статистика](https://github.com/fireru277/fireru277.github.io/wiki/Расчёт-сравнительной-статистики)
 
 [Курсовой проект](https://github.com/fireru277/fireru277.github.io/wiki/Курсовой-проект)
+
+[Лабораторная 1](https://github.com/fireru277/fireru277.github.io/wiki/Лабораторная-1)
