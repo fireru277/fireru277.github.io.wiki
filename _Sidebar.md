@@ -1,4 +1,4 @@
-[Лабораторные 1-3](https://github.com/fireru277/fireru277.github.io.git)
+[Домашняя страница](https://github.com/fireru277/fireru277.github.io.git)
 
 [Отчет по внедрению](https://github.com/fireru277/fireru277.github.io/wiki/Отчет-по-лабораторным-работам-4-6)
 
